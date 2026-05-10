@@ -1,0 +1,22 @@
+[project]
+name = "yt"
+version = "0.1.0"
+description = "Short-form video automation bot"
+authors = [{ name = "Satyajit" }]
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "yt-dlp>=2025.1.0,<2026.0.0",
+    "google-api-python-client>=2.140.0,<3.0.0",
+    "python-dotenv>=1.0.1,<2.0.0",
+]
+
+[project.scripts]
+yt = "yt.main:main"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.0.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
